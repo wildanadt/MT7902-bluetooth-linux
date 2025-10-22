@@ -1,0 +1,1 @@
+savedcmd_btusb.ko := ld.lld -r -m elf_x86_64 -mllvm -import-instr-limit=5 -z noexecstack --build-id=sha1  -T /usr/lib/modules/6.17.4-4-cachyos/build/scripts/module.lds -o btusb.ko btusb.o btusb.mod.o .module-common.o
